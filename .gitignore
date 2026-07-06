@@ -1,0 +1,35 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+backend/uploads/
+.DS_Store
+coverage/
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+backend/.env
+frontend/.env
+
+# Uploads
+uploads/
+
+# Logs
+*.log
+logs/
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
